@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.1.10] — 2026-12-09
+
+### Fixed
+- Clear the Dependabot alerts on `cross-spawn` (critical and high, ReDoS) and `vue-i18n` with its `@intlify/core-base` and `@intlify/shared` (high, `escapeParameter` and `sanitizeTranslatedHtml` bypasses) without `--force`: `cross-spawn` 7.0.6 to 7.1.2 (lockfile refresh), `vue-i18n` 11.4.16 to 11.4.27 (same minor, pinned in `package.json`; `@intlify/*` follow). `npm audit`: 0 vulnerabilities.
+
 ## [1.1.9] — 2026-11-13
 
 ### Fixed
