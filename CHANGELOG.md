@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.1.11] — 2026-12-22
+
+### Fixed
+- Clear the critical `vite` advisory (GHSA-p4f5-76q4-ffq7, remote code execution through a network-exposed dev server) without `--force`: `vite` 8.3.5 to 8.4.5 (lockfile refresh; `rolldown` and `postcss` follow). The same `npm audit fix` clears `parse5` (high, dev-only via `jsdom`, 8.0.1 to 8.1.1) and `semver` (medium, 7.8.5 to 7.8.6). `npm audit`: 0 vulnerabilities.
+
 ## [1.1.10] — 2026-12-09
 
 ### Fixed
