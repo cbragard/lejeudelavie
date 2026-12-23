@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.1.12] — 2026-12-23
+
+### Changed
+- The Content-Security-Policy is now sent by the application's own nginx instead of the reverse proxy. Same policy, byte for byte.
+
 ## [1.1.11] — 2026-12-22
 
 ### Fixed
