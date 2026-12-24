@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.1.13] — 2026-12-24
+
+### Changed
+- Lockfile refresh within the declared ranges, without `--force`: `axios` 1.20.0 to 1.23.0, `postcss-selector-parser` 7.1.6 to 7.2.1, `vue` 3.5.43 to 3.5.48, `@vitejs/plugin-vue` 6.0.7 to 6.1.2 and transitive packages. `@e-xode/vui` stays at 0.7.4. `npm audit`: 0 vulnerabilities.
+
 ## [1.1.12] — 2026-12-23
 
 ### Changed
