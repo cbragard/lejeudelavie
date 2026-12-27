@@ -1,5 +1,10 @@
 # Changelog
 
+## [Unreleased]
+
+### Changed
+- Update dependencies within their current major: `@vue/test-utils` 2.4.10 to 2.6.0, `eslint` 10.12.0 to 10.17.0, `eslint-plugin-vue` 10.11.1 to 10.14.0, `sass` 1.105.1 to 1.109.0, `vue-i18n` 11.4.27 to 11.5.3, and the lockfile. `@e-xode/vui` stays at 0.7.4.
+
 ## [1.1.13] — 2026-12-24
 
 ### Changed
