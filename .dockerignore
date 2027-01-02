@@ -3,6 +3,7 @@ dist
 .git
 .gitignore
 .github
+.claude
 *.md
 .DS_Store
 .env
